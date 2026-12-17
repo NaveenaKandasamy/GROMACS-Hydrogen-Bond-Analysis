@@ -5,14 +5,14 @@ Python-based hydrogen bond analysis and visualization of GROMACS molecular dynam
 
 ### Comparative Hydrogen Bond Number
 
-The following graph compares hydrogen bond numbers across three molecular systems during molecular dynamics simulations.
+The following graph compares hydrogen bond numbers across three molecular systems during 500ns molecular dynamics simulations.
 
 ![Hydrogen Bond Analysis](hbond500all.jpg)
 
 **Systems compared:**
-- Cognate
-- Homogentisic acid
-- DHBA
+- Cognate complex
+- Homogentisic acid complex
+- DHBA complex
 
 **X-axis:** Simulation Time (ns)
 
